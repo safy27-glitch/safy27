@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>اتصل بنا - نبض الحياة</title>
+<script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-green-50 text-gray-900 p-6">
+<header class="bg-white shadow p-6 text-center">
+<h1 class="text-3xl font-bold text-green-700">اتصل بنا</h1>
+</header>
+<main class="max-w-xl mx-auto mt-6">
+<form name="contact" method="POST" data-netlify="true" class="bg-white p-6 rounded shadow">
+<input type="hidden" name="form-name" value="contact" />
+
+
+<label class="font-bold">الاسم</label>
+<input name="name" required class="border p-2 w-full mb-4" />
+
+
+<label class="font-bold">البريد الإلكتروني</label>
+<input type="email" name="email" required class="border p-2 w-full mb-4" />
+
+
+<label class="font-bold">الرسالة</label>
+<textarea name="message" required class="border p-2 w-full mb-4"></textarea>
+
+
+<button type="submit" class="bg-green-700 text-white px-6 py-2 rounded">إرسال</button>
+</form>
+</main>
+</body>
+</html>
